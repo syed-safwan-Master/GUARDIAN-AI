@@ -1,0 +1,26 @@
+[
+  {
+    "id": "inc_001",
+    "type": "accident",
+    "severity": "high",
+    "location": { "lat": 40.7128, "lng": -74.0060 },
+    "reported_at": "2026-04-15T08:30:00Z",
+    "description": "Multi-vehicle collision blocking two lanes"
+  },
+  {
+    "id": "inc_002",
+    "type": "road_closure",
+    "severity": "medium",
+    "location": { "lat": 40.7200, "lng": -74.0100 },
+    "reported_at": "2026-04-15T07:15:00Z",
+    "description": "Road works on northbound carriageway"
+  },
+  {
+    "id": "inc_003",
+    "type": "flooding",
+    "severity": "low",
+    "location": { "lat": 40.7300, "lng": -74.0150 },
+    "reported_at": "2026-04-15T09:00:00Z",
+    "description": "Minor surface water – drive with caution"
+  }
+]

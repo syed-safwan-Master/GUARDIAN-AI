@@ -1,0 +1,38 @@
+[
+  {
+    "id": "seg_001",
+    "name": "Main Street & 5th Ave",
+    "coordinates": [[40.7128, -74.0060], [40.7135, -74.0055]],
+    "base_risk": 0.45,
+    "features": {
+      "lighting": "poor",
+      "road_type": "urban",
+      "speed_limit_kmh": 50,
+      "historical_accident_rate": 0.3
+    }
+  },
+  {
+    "id": "seg_002",
+    "name": "Highway 101 North",
+    "coordinates": [[40.7200, -74.0100], [40.7300, -74.0150]],
+    "base_risk": 0.2,
+    "features": {
+      "lighting": "good",
+      "road_type": "highway",
+      "speed_limit_kmh": 100,
+      "historical_accident_rate": 0.1
+    }
+  },
+  {
+    "id": "seg_003",
+    "name": "Downtown Bridge",
+    "coordinates": [[40.7050, -73.9950], [40.7060, -73.9940]],
+    "base_risk": 0.65,
+    "features": {
+      "lighting": "moderate",
+      "road_type": "bridge",
+      "speed_limit_kmh": 40,
+      "historical_accident_rate": 0.55
+    }
+  }
+]
